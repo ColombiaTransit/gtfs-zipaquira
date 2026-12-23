@@ -1,0 +1,321 @@
+stop_id,stop_name,lat,lon
+Z001,Las Villas,5.011749,-73.993605
+Z002,Julio Caro,5.010454,-73.998614
+Z003,Avenida 15 con Carrera 22,5.013284,-74.002468
+Z004,Avenida 15 con Calle 1,5.0161,-74.002188
+Z005,Calle 1 con Carrera 21,5.014365,-74.000381
+Z006,Calle 3 con Carrera 22,5.015071,-73.998314
+Z007,Calle 4 con Carrera 20,5.017134,-73.998506
+Z008,Avenida 15 con Calle 4,5.019436,-74.00001
+Z009,Calle 4 con Carrera 11,5.021601,-74.001581
+Z010,Calle 3 con Carrera 10,5.02153,-74.003015
+Z011,Calle 3 con Carrera 7,5.022882,-74.004931
+Z012,Calle 4 con Carrera 4,5.024214,-74.006814
+Z013,Calle 5 con Carrera 2,5.025638,-74.007855
+Z014,Calle 8 con Transversal 2,5.027826,-74.007036
+Z015,Calle 8 con Carrera 5,5.026941,-74.004439
+Z016,Calle 10 con Carrera 6C,5.028107,-74.002626
+Z017,Calle 10 con Carrera 9,5.027405,-74.00029
+Z018,Calle 10 con Carrera 13,5.026887,-73.997917
+Z019,Calle 13 con Carrera 13A,5.028717,-73.997055
+Z020,Calle 14A con Carrera 16,5.029745,-73.995264
+Z021,Calle 18 con Carrera 16,5.032462,-73.994817
+Z022,Calle 25 con Carrera 17,5.03392,-73.992965
+Z023,Calle 26 con Carrera 14,5.035659,-73.994027
+Z024,Calle 26 con Carrera 17,5.034104,-73.992651
+Z025,La Florida,5.031958,-73.990921
+Z026,San Rafael,5.033057,-73.989902
+Z027,Carrera 19B - La Florida,5.032663,-73.991271
+Z028,Calle 26 con Carrera 17,5.034418,-73.992681
+Z029,Calle 26A con Carrera 14,5.036067,-73.993666
+Z030,Calle 29 con Carrera 11B,5.037992,-73.993203
+Z031,Calle 28 con Carrera 15,5.036434,-73.992196
+Z032,Calle 25 con Carrera 14,5.035578,-73.994397
+Z033,Calle 20 con Carrera 13,5.033909,-73.996423
+Z034,Calle 16 con Carrera 13,5.031306,-73.997055
+Z035,Calle 13 con Carrera 13,5.028929,-73.997695
+Z036,Calle 11 con Carrera 10,5.028047,-73.999528
+Z037,Calle 10 con Carrera 7,5.027946,-74.001571
+Z038,Calle 10 con Calle 9,5.027575,-74.00367
+Z039,Calle 8 con Carrera 4,5.027454,-74.005509
+Z040,Calle 6 con Diagonal 5,5.026391,-74.006733
+Z041,Calle 6 con Carrera 5,5.025162,-74.004954
+Z042,Calle 10 con Calle 6,5.026541,-74.003407
+Z043,Calle 8 con Carrera 9A,5.025595,-74.000692
+Z044,Calle 6 con Carrera 10,5.023571,-74.001625
+Z045,Calle 6 con Carrera 13,5.022051,-73.999482
+Z046,Avenida 15 con Calle 5,5.020598,-73.998855
+Z047,Calle 4 con Carrera 17,5.018697,-73.999719
+Z048,Calle 3 con Carrera 19,5.016572,-73.999826
+Z049,Calle 4 con Carrera 27,5.013902,-73.995707
+Z050,San Miguel,5.033138,-73.958595
+Z051,San Miguel,5.032628,-73.963121
+Z052,La Mariela,5.026592,-73.96697
+Z053,Calle 3 con Carrera 3,5.022885,-73.970004
+Z054,Variante de Zipaquirá - El Llano,5.026188,-73.975891
+Z055,Calle 8 con Carrera 34A,5.025503,-73.983043
+Z056,Calle 8 con Carrera 33,5.024678,-73.985788
+Z057,Calle 8 con Carrera 26,5.025699,-73.988247
+Z058,Calle 8 con Transversal 22,5.026091,-73.989982
+Z059,Calle 8 - Metro,5.025656,-73.99271
+Z060,Calle 8 con Carrera 17A,5.025283,-73.995163
+Z061,Calle 8 con Carrera 12,5.025137,-73.997764
+Z062,Calle 8 con Carrera 10,5.025647,-74.000446
+Z063,Calle 10 con Calle 6,5.026628,-74.0033
+Z064,Calle 9 con Carrera 4,5.028036,-74.005207
+Z065,Calle 7 con Carrera 3,5.027002,-74.00675
+Z066,Carrera 3 con Diagonal 4,5.024623,-74.007633
+Z067,Calle 2 con Carrera 4,5.02318,-74.007153
+Z068,Calle 2 con Carrera 8,5.021638,-74.004849
+Z069,Calle 2 con Carrera 10,5.020661,-74.003566
+Z070,Calle 1 con Carrera 8,5.018446,-74.004948
+Z071,Carrera 11 - Éxito,5.017985,-74.00398
+Z072,Calle 2 con Carrera 11,5.020194,-74.002575
+Z073,Calle 4 con Carrera 13,5.020737,-74.001053
+Z074,Avenida 15 con Calle 4A,5.019792,-73.999434
+Z075,Avenida 15 con Calle 7,5.021939,-73.99729
+Z076,Avenida 15 con Transversal 15,5.023859,-73.995504
+Z077,Calle 8 con Carrera 20,5.025305,-73.993973
+Z078,Calle 8 - Centro Comercial Megacity,5.025755,-73.991255
+Z079,Calle 8 con Carrera 26,5.025705,-73.988507
+Z080,Calle 8 con Carrera 33,5.024536,-73.986007
+Z081,Calle 8 con Carrera 34A,5.025294,-73.983197
+Z082,Calle 8 - El Llano,5.025971,-73.976374
+Z083,Calle 3 con Carrera 3,5.022787,-73.970084
+Z084,La Mariela,5.027368,-73.966424
+Z085,San Miguel,5.033348,-73.962504
+Z086,Puente Nazaret,5.042121,-73.967934
+Z087,Granja,5.038782,-73.961578
+Z088,Vía a Nemocón - Granja,5.036126,-73.964012
+Z089,Vía a Nemocón - Villa Natividad,5.032729,-73.970301
+Z090,Calle 1 con Carrera 10,5.018848,-74.004879
+Z091,Calle 1 con Carrera 7,5.021427,-74.005814
+Z092,Calle 4 con Carrera 9,5.022533,-74.00319
+Z093,Calle 7 con Carrera 9,5.024678,-74.001931
+Z094,Calle 8 con Carrera 12,5.024939,-73.997736
+Z095,Villa Natividad,5.029743,-73.972392
+Z096,Vía a Nemocón - Escuela,5.034109,-73.96711
+Z097,Vía Cogua - Nemocón con Vía a Nemocón,5.037698,-73.959489
+Z098,El Rudal,5.015862,-73.985071
+Z099,Carrera 36 - La Toscana,5.013898,-73.986371
+Z100,Carrera 36 - Hostal el Dorado,5.011281,-73.987229
+Z101,Variante de Zipaquirá - La Toscana,5.011035,-73.984461
+Z102,Variante de Zipaquirá - Paso Ancho,5.015833,-73.979215
+Z103,Variante de Zipaquirá - El Llano,5.022674,-73.97713
+Z104,Variante de Zipaquirá - El Llano,5.01951,-73.978278
+Z105,Calle 5A con Carrera 36,5.022969,-73.983235
+Z106,Carrera 12 con Carrera 22,5.028876,-73.99029
+Z107,El Reposo,5.027674,-73.992713
+Z108,Calle 8 con Carrera 20,5.025488,-73.994006
+Z109,Calle 2 con Carrera 9,5.021203,-74.004032
+Z110,Calle 5 con Carrera 9,5.023189,-74.002769
+Z111,Calle 6 con Carrera 36,5.024099,-73.982981
+Z112,Carrera 36 - Unidad Permanente de Justicia,5.02247,-73.983533
+Z113,Carrera 36 - La Toscana,5.019848,-73.984401
+Z114,Calle 7 con Carrera 36,5.018131,-73.984968
+Z115,Portachuelo,5.002448,-74.005736
+Z116,Santa Librada,4.996856,-74.003839
+Z117,Variante de Zipaquirá con Vía a Cajicá,4.992651,-74.003398
+Z118,Vía a Cajicá - Santa Librada,4.999796,-74.003727
+Z119,Vía a Cajicá - Matadero,5.00683,-74.004954
+Z120,Avenida 15 con Calle 3A,5.018386,-74.001019
+Z121,Calle 7 con Carrera 12,5.023476,-73.999171
+Z122,Calle 7 con Carrera 10,5.024129,-74.001361
+Z123,Calle 9 con Carrera 9,5.027075,-74.000572
+Z124,Calle 14 con Carrera 7,5.03005,-74.000797
+Z125,Calle 18 con Carrera 7,5.032666,-74.000341
+Z126,Carrera 7 con Transversal 7,5.035035,-73.999261
+Z127,Calle 23 con Transversal 11,5.036449,-73.996985
+Z128,Calle 26 con Carrera 11,5.0374,-73.995257
+Z129,Calle 31 con Carrera 11,5.040442,-73.992983
+Z130,Calle 27 con Carrera 11,5.037922,-73.994854
+Z131,Calle 25 con Carrera 11A,5.036325,-73.995393
+Z132,Calle 20A con Carrera 11A,5.034591,-73.997349
+Z133,Calle 18 con Carrera 10,5.032907,-73.998633
+Z134,Calle 15 con Carrera 10,5.030458,-73.999121
+Z135,Calle 1 con Carrera 11,5.016763,-74.004885
+Z136,Calle 1 - SENA Zipaquirá,5.014036,-74.005245
+Z137,Vía a Cajicá con Calle 1,5.01047,-74.00525
+Z138,Rincón de Barandillas,5.021682,-73.97002
+Z139,La Mariela,5.019572,-73.964207
+Z140,Calle 3 - La Mariela,5.020632,-73.966982
+Z141,Calle 5 con Carrera 5,5.024902,-74.005317
+Z142,Calle 3 con Carrera 5,5.021743,-73.968648
+Z143,Aposentos Altos,5.033403,-74.007299
+Z144,Calle 14 con Transversal 2,5.031256,-74.006569
+Z145,Calle 12 con Transversal 3C,5.029721,-74.005171
+Z146,Calle 13 con Transversal 3,5.030193,-74.005738
+Z147,Calle 17 con Carrera 4,5.032114,-74.004178
+Z148,Calle 18 con Carrera 5,5.03263,-74.003476
+Z149,Calle 15 con Carrera 5C,5.031159,-74.003001
+Z150,Calle 14 con Carrera 6B,5.030442,-74.001983
+Z151,Calle 13 con Carrera 6C,5.029648,-74.002086
+Z152,Calle 10 con Carrera 7,5.027839,-74.001647
+Z153,Calle 9 con Carrera 10,5.026642,-73.999753
+Z154,Calle 8 con Carrera 17A,5.025124,-73.994969
+Z155,Avenida 15 con Calle 7C,5.023221,-73.996414
+Z156,Avenida 15 con Calle 3B,5.018817,-74.000933
+Z157,Calle 2A con Carrera 14A,5.017851,-74.002186
+Z158,Calle 1B con Carrera 17A,5.01609,-74.00117
+Z159,Calle 4 con Carrera 21,5.0164,-73.998035
+Z160,Calle 4 con Carrera 29,5.011951,-73.99363
+Z161,Calle 4 con Carrera 27,5.013922,-73.995554
+Z162,Calle 4 con Carrera 22,5.015937,-73.997434
+Z163,Calle 4A con Carrera 19,5.017919,-73.998452
+Z164,Calle 6 con Carrera 18,5.020005,-73.997005
+Z165,Calle 12 con Carrera 6C,5.029197,-74.001972
+Z166,Calle 14 con Carrera 6A,5.030806,-74.002391
+Z167,Calle 15 con Carrera 6A,5.030961,-74.002432
+Z168,Calle 15 con Carrera 5C,5.030959,-74.003176
+Z169,Calle 15 con Carrera 5A,5.031366,-74.003413
+Z170,Calle 19 con Carrera 4,5.033256,-74.004367
+Z171,Calle 14B con Transversal 3,5.031199,-74.004995
+Z172,Calle 12 con Carrera 4,5.029765,-74.004736
+Z173,Calle 14 con Transversal 3,5.030594,-74.005456
+Z174,Calle 1 - SENA Zipaquirá,5.013811,-74.005013
+Z175,Calle 1 con Carrera 11,5.01668,-74.004669
+Z176,Calle 1 con Carrera 10,5.018891,-74.004825
+Z177,Calle 23 con Transversal 10,5.036189,-73.996713
+Z178,Carrera 7 con Transversal 11,5.035778,-73.998985
+Z179,Calle 19A con Carrera 7,5.033291,-74.000124
+Z180,Calle 15 con Carrera 7,5.030648,-74.000554
+Z181,Calle 8 con Carrera 8,5.025977,-74.001979
+Z182,Avenida 15 con Calle 1,5.016448,-74.002339
+Z183,Avenida 15 con Carrera 22,5.013183,-74.002697
+Z184,Calle 1 con Carrera 22,5.013922,-73.999738
+Z185,Calle 1 con Carrera 18,5.015447,-74.00144
+Z186,Carrera 12 con Carrera 16,5.02685,-73.995745
+Z187,Calle 24 con Carrera 17,5.033394,-73.993746
+Z188,Calle 18 con Carrera 15,5.032403,-73.995604
+Z189,Calle 15 con Carrera 14,5.030429,-73.996527
+Z190,Calle 7 con Carrera 2,5.027349,-74.007578
+Z191,Calle 3 con Carrera 20,5.016292,-73.999422
+Z192,Frigorífico,5.010161,-74.003836
+Z193,Avenida 15 con Avenida Industrial,5.010442,-74.002448
+Z194,Calle 8 con Carrera 11,5.02502,-73.999189
+Z195,Calle 8 con Carrera 9,5.02595,-74.001337
+Z196,Calle 23 con Transversal 7,5.037444,-73.999285
+Z197,Sector De Los Ocampos,5.04248,-74.0005
+Z198,Diagonal 22 con Transversal 7,5.037051,-73.999386
+Z199,Calle 22 con Carrera 6A,5.035927,-73.99988
+Z200,Calle 18 con Transversal 5D,5.033162,-74.002392
+Z201,Calle 23 con Carrera 5B,5.034687,-74.003081
+Z202,Calle 18 con Carrera 6C,5.032823,-74.001641
+Z203,Villa del Rosario,5.01963,-73.987705
+Z204,Calle 6 con Carrera 32,5.022096,-73.98766
+Z205,Calle 7 - Las Villas,5.018861,-73.986012
+Z206,Calle 7 con Carrera 32,5.019853,-73.988592
+Z207,Calle 7 con Transversal 22,5.020722,-73.992199
+Z208,Calle 7 con Carrera 18,5.021565,-73.995377
+Z209,Calle 7 con Carrera 15,5.022591,-73.997677
+Z210,Carrera 18 con Carrera 19,5.02132,-73.995349
+Z211,Calle 7 con Transversal 22,5.020635,-73.99239
+Z212,Calle 7 con Carrera 32,5.019772,-73.988786
+Z213,Las Villas,5.01882,-73.986219
+Z214,Calle 7 con Carrera 36,5.018584,-73.984686
+Z215,El Llano,5.021198,-73.983822
+Z216,Calle 6B con Carrera 32,5.022919,-73.987468
+Z217,Bosques de Silesia,5.03788,-74.009302
+Z218,Pasoancho,5.005963,-73.979055
+Z219,Calle 23 con Carrera 2,5.036356,-74.005895
+Z220,Calle 23 con Carrera 5A,5.03707,-74.003988
+Z221,Calle 23 con Carrera 2,5.036481,-74.005834
+Z222,Calle 21 con Carrera 4,5.034683,-74.005233
+Z223,Carrera 5B con Transversal 5D,5.03408,-74.003518
+Z224,Calle 17 con Carrera 5B,5.032111,-74.003169
+Z225,Calle 17 con Carrera 7,5.031916,-74.000464
+Z226,Calle 13 con Carrera 7,5.029383,-74.001139
+Z227,Carrera 7 con Carrera 8,5.026951,-74.002342
+Z228,Calle 4A con Carrera 20,5.017693,-73.997978
+Z229,Calle 6 con Carrera 20,5.019303,-73.996443
+Z230,Calle 6 - Alameda Ciudadela,5.017434,-73.994426
+Z231,Carrera 27 con Diagonal 4C,5.015864,-73.993422
+Z232,Diagonal 4B con Diagonal 4B Bis,5.013795,-73.992882
+Z233,Diagonal 4B - La Toscana,5.012287,-73.991161
+Z234,Avenida Industrial con Calle 4,5.010951,-73.992435
+Z235,Vía a Briceño - La Toscana,5.008307,-73.986039
+Z236,Santa Isabel,5.034565,-73.981103
+Z237,Hacienda Susagua,5.031796,-73.980464
+Z238,Carrera 36 - Hacienda Susagua,5.031657,-73.980377
+Z239,Sede Pasoancho,5.007202,-73.984166
+Z240,Calle 4 - La Toscana,5.010281,-73.990191
+Z241,Carrera 29 con Diagonal 4,5.011886,-73.993352
+Z242,Carrera 28 con Diagonal 4B,5.014119,-73.993107
+Z243,Calle 6 con Carrera 27,5.016289,-73.993117
+Z244,Alameda Ciudadela,5.018236,-73.995107
+Z245,Calle 4C con Carrera 20,5.018775,-73.997166
+Z246,Carrera 4 con Carrera 5,5.028382,-74.003859
+Z247,Calle 17 con Carrera 5,5.03227,-74.003924
+Z248,Calle 20 con Carrera 5B,5.03396,-74.003209
+Z249,Calle 21 con Carrera 4,5.034813,-74.005219
+Z250,Las Villas,5.013785,-73.995512
+Z251,Carrera 27 con Diagonal 4B Bis,5.015524,-73.99375
+Z252,Carrera 28 con Diagonal 4B,5.014305,-73.993233
+Z253,Calle 4 con Carrera 19,5.017604,-73.998876
+Z254,Calle 9 con Carrera 5,5.027652,-74.004417
+Z255,Calle 15A con Calle 1B,5.0166,-74.00174
+Z256,Carrera 27 con Diagonal 4B Bis,5.015491,-73.993961
+Z257,Zua Esmeralda,5.035823,-73.982856
+Z258,Hacienda Susagua,5.036762,-73.985452
+Z259,Calle 30 con Carrera 26,5.034803,-73.986423
+Z260,Calle 28A con Carrera 26,5.03318,-73.986826
+Z261,Carrera 26 - La Esperanza,5.030518,-73.987525
+Z262,Carrera 26 - La Esperanza,5.027855,-73.987277
+Z263,Calle 8 con Carrera 26,5.025823,-73.988459
+Z264,Calle 8 - Centro Comercial Megacity,5.025898,-73.991157
+Z265,Calle 8A con Carrera 10,5.026141,-73.999802
+Z266,Calle 14 con Carrera 9,5.029728,-73.999827
+Z267,Calle 7 con Carrera 7,5.025363,-74.003116
+Z268,Calle 8 con Carrera 10,5.025296,-73.999794
+Z269,Carrera 26 - La Esperanza,5.027898,-73.987157
+Z270,Carrera 26 - La Esperanza,5.030501,-73.987399
+Z271,Calle 28A con Carrera 26,5.033164,-73.986699
+Z272,Calle 30 con Carrera 26,5.03505,-73.986231
+Z273,Hacienda Susagua,5.036451,-73.984972
+Z274,Carrera 6 con Calle 2,5.022332,-74.005851
+Z275,Calle 10 con Carrera 11,5.027171,-73.998833
+Z276,Calle 14 con Carrera 11,5.029757,-73.998427
+Z277,Calle 17A con Carrera 11,5.032478,-73.998011
+Z278,Calle 18 con Carrera 15,5.032447,-73.995589
+Z279,Calle 17 con Carrera 17A,5.031448,-73.993847
+Z280,Carrera 17 - Parroquia María Reina de la Paz,5.03544,-73.99072
+Z281,Calle 30 con Carrera 17,5.03713,-73.989492
+Z282,San Rafael,5.036082,-73.990399
+Z283,Calle 20 con Carrera 14,5.033748,-73.99603
+Z284,Calle 16 con Carrera 14,5.031269,-73.996435
+Z285,Calle 17 con Carrera 10,5.031842,-73.99887
+Z286,Calle 17 con Carrera 14,5.031602,-73.996254
+Z287,Calle 18 con Carrera 17,5.032301,-73.994142
+Z288,Carrera 11 con Diagonal 20,5.035019,-73.997459
+Z289,Calle 23 con Transversal 11,5.036544,-73.996748
+Z290,Calle 13 con Carrera 17A,5.028315,-73.994506
+Z291,Calle 14A con Carrera 20A,5.029515,-73.992974
+Z292,Carrera 22 con Diagonal 13B,5.029758,-73.99049
+Z293,San Rafael,5.03237,-73.990084
+Z294,Calle 28A con Transversal 22A,5.03438,-73.98861
+Z295,Calle 17 con Carrera 20A,5.031238,-73.99126
+Z296,Calle 17 con Carrera 19,5.031444,-73.993353
+Z297,Calle 14 con Carrera 19,5.028869,-73.994061
+Z298,Calle 12 con Carrera 16,5.027804,-73.995716
+Z299,Calle 8 con Carrera 16,5.02513,-73.996142
+Z300,Calle 8 con Carrera 11,5.025294,-73.999109
+Z301,Calle 17 con Carrera 17,5.031408,-73.994223
+Z302,Calle 25 con Carrera 19,5.032769,-73.992185
+Z303,Transversal 22 - San Rafael,5.0335,-73.989811
+Z304,Calle 17 con Diagonal 16,5.030768,-73.990189
+Z305,Carrera 21A con Diagonal 13,5.029335,-73.991045
+Z306,Calle 14A con Carrera 20,5.029668,-73.993179
+Z307,Calle 12 con Carrera 19,5.027699,-73.994171
+Z308,Villa María,5.029053,-73.984195
+Z309,Calle 13 con Carrera 33,5.028864,-73.983187
+Z310,Calle 12 con Carrera 31,5.028508,-73.985479
+Z311,Calle 10 con Carrera 32,5.026538,-73.984817
+Z312,Calle 10 con Carrera 32,5.026475,-73.984673
+Z313,Bolívar 83,5.033164,-74.010143
+Z314,Calle 11 con Carrera 1A,5.031571,-74.009263
+Z315,Carrera 1B con Transversal 2,5.02958,-74.008275
+Z316,Calle 6A con Carrera 17,5.02107,-73.997403
+Z317,Calle 14 con Carrera 11,5.029737,-73.9986
+Z318,Calle 10 con Carrera 6C,5.028285,-74.002697
+Z319,Calle 8 con Carrera 1B,5.028328,-74.008262
+Z320,Carrera 1 con Carrera 1A,5.030639,-74.008608
