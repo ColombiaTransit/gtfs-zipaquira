@@ -1,0 +1,37 @@
+key,lat,lon,radius_m,name,source
+CARRERA6,5.02237,-74.00584,40,Carrera 6 con Calle 2,Decreto 027 of 2026
+SANRAFAEL,5.0383,-73.9888,120,San Rafael,north end of Carrera 17; the decree says Calle 33
+SILESIA,5.0382,-74.0087,120,Bosques de Silesia,OSM neighbourhood
+ALAMEDA,5.0171,-73.9984,60,Alameda El Zipa,OSM: Calle 4A near Carrera 20
+TOSCANA,5.0114,-73.9925,90,Glorieta Las Villas,OSM roundabout
+ROTONDA,5.0093,-73.9878,50,Glorieta Variante,OSM roundabout
+AGUILAS,5.0060,-73.9790,300,Pasoancho,estimate: near the hamlet of Pasoancho in OSM
+SANMIGUEL,5.0329,-73.9588,150,San Miguel,OSM locality and streets
+BARANDILLAS,5.0222,-73.9691,60,Barandillas,OSM: road to San Miguel at Calle 3
+NAZARET,5.0422,-73.9674,100,Puente Nazaret,estimate: road from the Nemocón road to Cogua near the municipal limit
+CRUCECOGUA,5.0377,-73.9596,80,Cruce a Cogua,OSM: junction on the road to Nemocón
+SANTAISABEL,5.0343,-73.9812,60,Santa Isabel,OSM: streets west of Carrera 36
+POLIDEPORTIVO,5.0333,-73.9783,60,Polideportivo Santa Isabel,OSM: streets east of Carrera 36
+RINCON,5.0216,-73.9700,150,Rincón de Barandillas,OSM landuse
+MARIELA,5.0195,-73.9641,200,La Mariela,OSM locality
+BARINTERNO,5.0200,-73.9710,80,Barandillas,OSM streets
+BOLIVAR83,5.0328,-74.0102,120,Bolívar 83,OSM neighbourhood
+PETROMIL,5.0118,-73.9937,60,Las Villas,"estimate: Calle 4 near the roundabout, where OSM has a fuel station"
+ZUA,5.0357,-73.9836,200,Zua Esmeralda,OSM landuse
+APOSENTOS,5.0334,-74.0072,100,Aposentos Altos,estimate: north of Calle 14 on Transversal 1B
+SANJUANITO,5.0314,-74.0036,150,San Juanito,OSM neighbourhood
+ROSARIO,5.0205,-73.9874,100,Villa del Rosario,streets between Carrera 32 and 33 in OSM
+CATEDRAL,5.0215,-74.0072,90,Catedral de Sal,OSM: entrance road
+PORTACHUELO,5.0026,-74.0056,80,Portachuelo,OSM: streets west of the main road
+ARGELIA,5.0426,-73.9910,150,Argelia,OSM neighbourhood
+RUDAL,5.0158,-73.9853,150,El Rudal,estimate: streets beside Carrera 36
+PTAR,5.0201,-73.9800,60,Vía PTAR,OSM: road from the Variante to San Gabriel
+SANGABRIEL,5.0223,-73.9826,60,San Gabriel,OSM: streets between Carrera 37 and 38
+FERROCARRIL,5.0284,-73.9917,120,Paseo del Ferrocarril,OSM: old railway
+VILLAMARIA,5.0289,-73.9842,150,Villa María,OSM streets
+FRIGORIFICO,5.0101,-74.0037,150,Frigorífico,OSM landuse
+AMOLADERO,5.0430,-74.0005,120,Quebrada El Amoladero,OSM: fork on Transversal 7
+VILLAS,5.0138,-73.9955,80,Las Villas,OSM: Calle 4 at Diagonal 4C
+CASONA,5.0201,-74.0050,70,La Casona,OSM: Calle 1 at Carrera 9
+ROTONDASR,5.0332,-73.9897,60,Rotonda de San Rafael,OSM roundabout
+VARIANTE,5.01656,-73.97901,8,Variante,"OSM: carriageway to the north; there is no crossing to the PTAR road on the map, so the bus turns at the Calle 8 roundabout"

@@ -5,15 +5,12 @@ name: Fetch OSM data from Overpass
 # Note: a variable is not masked, so its value can appear in the log.
 
 on:
-  push:
-    branches: [first-feed]
-    paths: [scripts/fetch_osm.py]
   workflow_dispatch:
     inputs:
       parts:
-        description: "Parts to fetch (stops routes stations roads pois); empty = all"
+        description: "Parts to fetch (roads pois, also stops routes stations)"
         required: false
-        default: ""
+        default: "roads pois"
 
 permissions:
   contents: write

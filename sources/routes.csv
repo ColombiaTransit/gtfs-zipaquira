@@ -1,0 +1,16 @@
+route,name,companies,start,end,hours_source,headsign_0,headsign_1
+10,San Rafael,"Transportes Esmeralda, Autoclipper, Cootranszipa",06:00,19:30,Cootranszipa,San Rafael - Centro (recorrido A),San Rafael - Centro (recorrido B)
+20,San Carlos,"Transportes Esmeralda, Autoclipper, Cootranszipa",06:00,19:30,Cootranszipa,San Carlos - Centro (recorrido A),San Carlos - Centro (recorrido B)
+30,Bosques de Silesia - Pasoancho,"Transportes Esmeralda, Transportes Duarte, Transportes Terrestres Guasa",06:00,19:30,estimated,Pasoancho,Bosques de Silesia
+40,San Miguel,Transportes Esmeralda,06:00,19:30,estimated,Centro - San Miguel,
+50,Nazaret - Centro,Transportes Esmeralda,06:00,19:30,estimated,Centro - Nazaret,
+60,Santa Isabel,"Autoclipper, Cootranszipa",05:30,20:00,Cootranszipa,Centro - Santa Isabel,
+70,Barandillas,"Transportes Esmeralda, Autoclipper, Cootranszipa",04:54,21:00,Cootranszipa,Centro - Barandillas,
+80,Bolívar 83,Transportes Terrestres Guasa,06:00,19:30,estimated,Centro - Bolívar 83,
+130,Circular,Cootranszipa,06:00,19:00,Cootranszipa,Circular Sur - Norte,Circular Sur - Occidente
+140,Aposentos Altos,Rápido Fénix,06:00,19:30,estimated,Zua Esmeralda - Centro,Aposentos Altos - Centro - Las Villas
+150,Catedral de Sal,"Transportes Terrestres Guasa, Autoclipper, Cootranszipa, Transportes Duarte",06:00,19:30,estimated,Catedral de Sal - Villa del Rosario,
+160,Argelia - Portachuelo,Transportes Esmeralda,06:00,19:30,estimated,Argelia - Portachuelo (recorrido 1),Argelia - Portachuelo (recorrido 2)
+170,San Gabriel - Villa María,"Transportes Terrestres Guasa, Autoclipper",06:00,19:30,estimated,El Rudal - San Gabriel - Centro,Villa María - Centro
+180,San Antonio,"Transportes Esmeralda, Transportes Terrestres Guasa, Autoclipper, Transcogua",06:00,19:30,estimated,San Antonio - Centro - Frigorífico,
+200,Circular San Pablo Única,Transportes Duarte,06:00,19:30,estimated,Centro - San Pablo - Las Villas,
